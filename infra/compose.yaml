@@ -1,0 +1,32 @@
+name: memoryclutch
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: memoryclutch
+      POSTGRES_USER: memoryclutch
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD for local PostgreSQL}
+    ports:
+      - '127.0.0.1:5432:5432'
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  qdrant:
+    image: qdrant/qdrant:v1.17.0
+    ports:
+      - '127.0.0.1:6333:6333'
+    volumes:
+      - qdrant-data:/qdrant/storage
+
+  redis:
+    image: redis:7.4-alpine
+    ports:
+      - '127.0.0.1:6379:6379'
+    volumes:
+      - redis-data:/data
+
+volumes:
+  postgres-data:
+  qdrant-data:
+  redis-data:

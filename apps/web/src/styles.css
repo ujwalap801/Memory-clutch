@@ -1,0 +1,21 @@
+@import 'tailwindcss' source('./');
+
+@theme {
+  --color-primary: #d6204e;
+  --color-primary-hover: #b91840;
+  --color-primary-light: #fde8ee;
+  --color-background: #faf9fb;
+  --color-surface: #ffffff;
+  --color-foreground: #18181b;
+  --color-secondary: #71717a;
+  --color-border: #e4e4e7;
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-error: #dc2626;
+  --font-sans: 'Inter Variable', sans-serif;
+  --font-heading: 'Plus Jakarta Sans Variable', sans-serif;
+}
+
+body {
+  @apply bg-background font-sans text-foreground;
+}

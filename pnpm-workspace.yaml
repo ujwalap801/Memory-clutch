@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  '@prisma/engines': false
+  prisma: false
+minimumReleaseAgeExclude:
+  - prettier@3.10.3
+  - vite@8.4.3
+
+storeDir: node_modules/.pnpm-store

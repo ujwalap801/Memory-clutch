@@ -1,0 +1,26 @@
+{
+  "name": "memoryclutch",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter @memoryclutch/web dev",
+    "dev:api": "pnpm --filter @memoryclutch/api... build && pnpm --filter @memoryclutch/api start",
+    "lint": "eslint .",
+    "format:check": "prettier --check \"{*.json,*.mjs,*.yaml,apps/**/*,packages/**/*,infra/**/*}\"",
+    "typecheck": "pnpm -r typecheck",
+    "build": "pnpm -r build",
+    "test": "pnpm --filter @memoryclutch/api... build && pnpm -r test",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm build && pnpm -r test"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.19.5",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0"
+  }
+}
