@@ -21,5 +21,6 @@ Documentation-only baseline; implementation has not started.
 - [Deployment Architecture](docs/14_DEPLOYMENT_ARCHITECTURE.md)
 - [Implementation Roadmap](docs/15_IMPLEMENTATION_ROADMAP.md)
 - [Environment Variables](docs/16_ENVIRONMENT_VARIABLES.md)
+- [Design Handoff](docs/design/README.md)
 
 See [AGENTS.md](AGENTS.md) for development workflow.
