@@ -1,4 +1,4 @@
-# MemoryClutch
+# Momentra
 
 Capture anything. Remember everything. Act at the right time.
 
